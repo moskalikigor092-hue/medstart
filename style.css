@@ -316,3 +316,4 @@ td:first-child{font-weight:700;color:var(--forest);width:38%}
 .threat p{color:var(--muted);font-size:15.5px}
 @media (max-width:960px){.threats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.threats{grid-template-columns:1fr}}
+.risk-sub{font-size:clamp(24px,3vw,32px);margin:64px 0 24px}
