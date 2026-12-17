@@ -1,6 +1,6 @@
 // ===== Настройки =====
 // Адрес, на который приходят сообщения из формы обратной связи.
-const FEEDBACK_EMAIL = ''; // TODO: вписать почту команды, например 'medstart@mail.ru'
+const FEEDBACK_EMAIL = 'jasmin.riza27@gmail.com';
 const PHOTO_CREDITS = 'Unsplash (unsplash.com) — свободная лицензия';
 
 // Header background on scroll
